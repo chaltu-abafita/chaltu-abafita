@@ -1,7 +1,6 @@
 ## 👋 Hi, I'm Chaltu
 
-I’m a software testing engineer with **15+ years of experience**, currently focusing on
-**cybersecurity, threat modeling, and Python**.
+Security-focused IT professional with 14+ years of experience analyzing logs, investigating system anomalies, and troubleshooting complex enterprise environments. Hands-on experience with SIEM monitoring, threat detection, network traffic analysis, Windows/Linux hardening, and DFIR fundamentals. Proven ability to identify abnormal behavior, analyze system artifacts, and escalate incidents appropriately. 
 
 ---
 
