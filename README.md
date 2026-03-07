@@ -25,6 +25,10 @@ Security-focused IT professional with 14+ years of experience analyzing logs, in
 
 ### 📂 Featured Projects
 
+### 🔹 Nmap Automation Tool
+A Python-based tool that automates common Nmap scans and generates TXT/HTML reports.
+👉 Repository: https://github.com/chaltu-abafita/python-nmap-network-scanner
+
 #### 🔐 Threat Modeling – ParentVUE System
 STRIDE-based threat modeling and risk assessment of a FERPA-regulated K-12 ParentVUE platform.  
 👉 Repository: https://github.com/chaltu-abafita/threat-model-parentvue
